@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    font-family: Open-sans;
+}
+.head{
+    max-width: 100%;
+    margin: auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    align-items: center;
+}
+.btn1{
+    padding: 15px;
+    background-color: #24AB70;
+    color: white;
+    border-radius: 35px;
+    border: none;
+    cursor: pointer;
+}
+.section1{
+    max-width: 100%;
+    margin: auto;
+}
+.sec1-text{
+    
+}
